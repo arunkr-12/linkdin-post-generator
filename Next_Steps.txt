@@ -1,0 +1,2 @@
+1. Build for more specific user.
+2. Integrate Full AI as Post writer.
